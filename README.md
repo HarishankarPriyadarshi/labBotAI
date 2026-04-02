@@ -1,3 +1,8 @@
+# Virtual Lab Assistant (Production Refactor)
+
+Next.js App Router chatbot with AstraDB vector search and Gemini generation, refactored for streaming, modularity, and production controls.
+
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
